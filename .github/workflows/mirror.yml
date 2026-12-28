@@ -35,3 +35,21 @@ jobs:
           CODEBERG_KEY: ${{ secrets.CODEBERG_KEY }}
           GH_REPO: ${{ github.repository }}
           GH_TOKEN: ${{ github.token }}
+
+  prune:
+    name: prune
+    needs: codeberg
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      deployments: write # Delete the records of superseded deployments.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Keep the two latest deployments of each environment
+        run: .github/scripts/prune-deployments.sh
+        env:
+          GH_REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}

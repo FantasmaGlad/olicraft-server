@@ -1,7 +1,7 @@
 <h1 align="center">olicraft-server</h1>
 
 <p align="center">
-  La configuration et les mods du serveur Minecraft Olicraft.
+  La configuration du serveur Minecraft Olicraft.
 </p>
 
 <p align="center">
@@ -17,7 +17,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue" alt="Licence: MIT"></a>
 </p>
 
-Un serveur de survie entre proches, partagé ici pour l'entraide : chacun peut reprendre un réglage ou une idée.
+Serveur de survie entre proches. Dépôt public pour le partage et l'entraide.
 
 ## Où en est-on
 
@@ -25,7 +25,7 @@ Rien n'est encore configuré. Le serveur est prévu en NeoForge 1.21.1. Aucun fi
 
 ## Contribuer
 
-Une question ou une erreur : ouvrir un ticket. Une faille : [signalement privé](https://github.com/FantasmaGlad/olicraft-server/security/advisories/new).
+Tickets et contributions sont fermés pour l'instant. Une faille : [signalement privé](https://github.com/FantasmaGlad/olicraft-server/security/advisories/new).
 
 ## Licence
 
