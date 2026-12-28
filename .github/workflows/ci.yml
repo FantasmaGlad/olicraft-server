@@ -30,6 +30,8 @@ jobs:
         run: .github/scripts/lint-workflows.sh
       - name: Test the copy to Codeberg
         run: .github/scripts/mirror-test.sh
+      - name: Test the removal of old deployments
+        run: .github/scripts/prune-deployments-test.sh
 
   codeql:
     name: CodeQL (${{ matrix.language }})
